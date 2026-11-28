@@ -1,0 +1,19 @@
+Engram
+Copyright (c) 2026 Aditya Boxi
+Repository: https://github.com/adityaboxi/Engram
+
+This repository is governed by the Non-Commercial Source-Available License in
+the root LICENSE file.
+
+Third-Party Attributions
+-----------------------
+External packages installed via package managers (such as Python or Node
+packages) and third-party APIs or models are governed by their own licenses.
+
+Add entries below whenever you copy or adapt specific code snippets, prompt
+templates, or assets from third-party sources:
+
+- <Snippet / Helper Name>
+  Source: <URL or repo name>
+  License: <e.g., MIT License>
+  Copyright: <Original author / year>

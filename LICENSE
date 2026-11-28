@@ -1,0 +1,40 @@
+Non-Commercial Source-Available License
+Copyright (c) 2026 Aditya Boxi
+Repository: https://github.com/adityaboxi/Engram
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software for Non-Commercial Purposes only, subject to the following
+conditions:
+
+1. Permitted Non-Commercial Use: Any person may clone, copy, view, run,
+   modify, and share the Software for personal learning, academic study,
+   research, evaluation, or non-commercial projects, provided this copyright
+   notice and this permission notice appear in all copies or substantial
+   portions of the Software.
+
+2. Commercial Use Prohibited: You may NOT use, copy, modify, distribute,
+   host, or integrate the Software (in whole or in part, or as a modified or
+   derivative work) for any Commercial Purpose without prior written permission
+   from Aditya Boxi.
+
+   "Commercial Purpose" includes, without limitation:
+   - Selling, licensing, renting, leasing, or sublicensing the Software or any
+     modified or derivative version;
+   - Offering the Software, or any hosted or cloud service powered by it, as a
+     paid product, paid SaaS, paid subscription, or freemium commercial service;
+   - Generating revenue, fees, advertising income, paid consulting/training
+     fees, or commercial advantage from operating, hosting, or offering the
+     Software.
+
+3. Third-Party Components: This license covers only the original Software authored
+   by Aditya Boxi. External libraries, models, APIs, and third-party code
+   remain subject to their own respective licenses and terms.
+
+4. No Warranty: THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+   KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+   MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN
+   NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM,
+   DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+   OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
